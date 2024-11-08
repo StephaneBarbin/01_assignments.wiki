@@ -51,6 +51,8 @@ Animation).
 * Selection Buttons: Allows users to select all, deselect all, or invert the selection of QC checks.
 * Publish Button: Publishes the asset after running or fixing the QC checks.
 
+![QC UI](https://github.com/StephaneBarbin/01_assignments/tree/master/0_app/documents)
+
 ### **Running Checks**
 
 1. Selecting a Department:
