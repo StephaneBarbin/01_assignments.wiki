@@ -1,5 +1,6 @@
 # Quality Control Checks Documentation
 
+![qc_banner](https://github.com/StephaneBarbin/01_assignments/blob/master/0_app/documents/qc_banner.png)
 
 ## Overview
 
@@ -51,7 +52,7 @@ Animation).
 * Selection Buttons: Allows users to select all, deselect all, or invert the selection of QC checks.
 * Publish Button: Publishes the asset after running or fixing the QC checks.
 
-![QC UI](https://github.com/StephaneBarbin/01_assignments/blob/master/0_app/documents/ui_image.png)
+![qc_ui](https://github.com/StephaneBarbin/01_assignments/blob/master/0_app/documents/ui_image.png)
 
 ### **Running Checks**
 
