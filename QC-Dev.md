@@ -10,9 +10,9 @@ This document provides a detailed overview of the Quality Check (QC) tool design
 
 -   **Operating System:** Windows
 
--   **Software Dependency:** Autodesk Maya (exact version, if specific)
+-   **Software Dependency:** Autodesk Maya
 
--   **Libraries and Modules Used:** Mentioning the libraries specific to Python (e.g., `os`, `re`, or any Maya-specific Python API modules). If you used any third-party libraries, list them here.
+-   **Libraries and Modules Used:** Mentioning the libraries specific to Python (e.g., `os`, `re`, or any Maya-specific Python API modules).
 
 #### 3\. **Installation Instructions**
 
