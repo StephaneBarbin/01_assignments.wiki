@@ -14,10 +14,9 @@ warnings, and passed checks, and to take appropriate action before asset publish
 ### **Main Features:**
 
 * **Department-specific Checks:** Runs a variety of QC checks depending on the department (e.g., Modeling, Rigging, Animation).
-* **Report Generation:** Displays a report summarizing the checks, including pass, warning, and fail counts.
+* **Report Generation:** Displays a report summarizing the checks.
 * **Automatic Fixes:** Allows users to automatically resolve issues identified during the checks.
-* **Manual Selection:** Users can rerun checks selectively on specific items.
-* **Publishing:** Assets can be published even if some checks have failed, depending on the user's discretion.
+* **Publishing:** Assets can be published when all checks have passed.
 
 
 ## Installation
@@ -41,15 +40,13 @@ department's checks and imports them dynamically during runtime.
 ### **User Interface Overview**
 
 The UI consists of the following elements:
-* Fix This Button: Automatically fixes selected issues.
-* Department Dropdown Menu: Allows selection of departments (Modeling, Rigging,
+* Department Dropdown Menu: Allows selection of departments (e.g. Modeling, Rigging,
 Animation).
 * QC List Widget: Displays the list of available QC checks.
-* Run Selected Button: Runs checks on selected items.
-* Status Labels: Displays the number of passed, warning, and failed checks.
-* Results Window: Displays detailed results from each QC check.
-* Selection Buttons: Allows users to select all, deselect all, or invert the selection of QC checks.
-* Publish Button: Publishes the asset after running or fixing the QC checks.
+* Run Button: Runs all checks.
+* Fix Button: Automatically fixes the selected issue.
+* Report Button: Display a page with the check's description and a report if check fails.
+* Publish Button: Publishes the asset after running and fixing the QC checks.
 
 ![qc_ui](https://github.com/StephaneBarbin/01_assignments/blob/master/0_app/documents/ui_image.png)
 
