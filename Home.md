@@ -6,8 +6,7 @@
 
 This Quality Control (QC) Tool is designed to run a series of checks on digital assets across different
 departments (such as Modeling, Rigging, and Animation) within a production pipeline. It reports any
-issues or warnings and offers the user the option to automatically fix these issues, rerun the checks,
-or publish the asset despite any unresolved problems.
+issues or warnings and offers the user the option to automatically fix these issues and publish the asset.
 
 The tool provides a user interface (UI) within Maya, making it easy for users to view failed checks,
 warnings, and passed checks, and to take appropriate action before asset publishing.
