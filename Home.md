@@ -54,24 +54,18 @@ Animation).
 
 1. Selecting a Department:
 
-   ●  Choose the relevant department from the dropdown menu (e.g., Modeling).
-2. Selecting QC Checks:
+   ●  The app will automatically choose the department according to the scene's prefix or put it to default (first in the list) if the file name does not have the proper prefix.
 
-   ●  Select which checks to run from the checklist provided in the QC List Widget.
-3. Running the QC Checks:
+2. Running the QC Checks:
 
-   ●  Click the Run Selected button to run the selected QC checks for the chosen department. Results will be displayed in the Results Window.
+   ●  Click the Run button to run the checks for the chosen department. Results will be displayed in the Results Window.
 4. Fixing Issues:
 
-   ●  If any issues are detected, click the Fix This button to automatically fix the selected issues. If the tool cannot fix the issue, a warning or failure will remain, requiring manual intervention.
-5. Viewing Results:
+   ●  If any issues are detected, the box icon on the left of the checks becomes red. You can then either manually correct the issue or simply click the Fix button to the right of the check to automatically fix the issue. Next to the fix button is a report button, which will bring you to a page showing the check's description and a report of what exactly failed.
 
-   ●  The Results Window will display a summary of the check results, detailing which checks passed, triggered warnings, or failed.
-
-   ●  The Passed, Warning, and Failed labels will update based on the results.
 6. Publishing the Asset:
 
-   ●  After running the checks and resolving any issues, click the Publish button to save and publish the asset.
+   ●  After running the checks and resolving the issues, the run button changes to a Publish button to save and publish the asset.
 
 ## Quality Control Modules
 
