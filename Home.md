@@ -42,6 +42,7 @@ department's checks and imports them dynamically during runtime.
 The UI consists of the following elements:
 * Department Dropdown Menu: Allows selection of departments (e.g. Modeling, Rigging,
 Animation).
+* A Help button on the right of the dropdown menu that brings you to the Wiki Documentation.
 * QC List Widget: Displays the list of available QC checks.
 * Run Button: Runs all checks.
 * Fix Button: Automatically fixes the selected issue.
