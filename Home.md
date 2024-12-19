@@ -59,7 +59,7 @@ Animation).
 
 2. Running the QC Checks:
 
-   ●  Click the Run button to run the checks for the chosen department. Results will be displayed in the Results Window.
+   ●  Click the Run button to run the checks for the chosen department.
 4. Fixing Issues:
 
    ●  If any issues are detected, the box icon on the left of the checks becomes red. You can then either manually correct the issue or simply click the Fix button to the right of the check to automatically fix the issue. Next to the fix button is a report button, which will bring you to a page showing the check's description and a report of what exactly failed.
