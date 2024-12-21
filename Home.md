@@ -1,6 +1,6 @@
 # Quality Control Checks Documentation
 
-![qc_banner](https://github.com/StephaneBarbin/01_assignments/blob/master/0_app/documents/qc_banner.png)
+![qc_banner](https://github.com/StephaneBarbin/01_assignments/blob/master/0_app/img/qc_banner.png)
 
 ## Overview
 
