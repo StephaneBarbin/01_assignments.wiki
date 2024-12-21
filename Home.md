@@ -50,6 +50,7 @@ Animation).
 * Publish Button: Publishes the asset after running and fixing the QC checks.
 
 ![qc_ui](https://github.com/StephaneBarbin/01_assignments/blob/master/0_app/img/ui1_image.png)
+![qc_ui](https://github.com/StephaneBarbin/01_assignments/blob/master/0_app/img/ui2_image.png)
 
 ### **Running Checks**
 
