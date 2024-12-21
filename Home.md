@@ -49,7 +49,7 @@ Animation).
 * Report Button: Display a page with the check's description and a report if check fails.
 * Publish Button: Publishes the asset after running and fixing the QC checks.
 
-![qc_ui](https://github.com/StephaneBarbin/01_assignments/blob/master/0_app/documents/ui_image.png)
+![qc_ui](https://github.com/StephaneBarbin/01_assignments/blob/master/0_app/img/ui1_image.png)
 
 ### **Running Checks**
 
